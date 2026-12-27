@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Arun Kumar</h1>
 
-<h3 align="center"> Full Stack Developer</h3>
+<h3 align="center"> Senior Software Engineer</h3>
 
 <img align="right" alt="coding" width="400" src="https://media.tenor.com/2uyENRmiUt0AAAAC/coding.gif">
 
@@ -13,10 +13,6 @@
 ---
 
 - 🔭 I’m currently working on **School Management System**
-
-- 🌱 I’m currently learning **Laravel, Bootstrap, Next.js**
-
-- 💬 Ask me about **Laravel, React.js, Node.js, AJAX, JavaScript, Next.js**
 
 - 📫 How to reach me: **arunyadav79499@gmail.com**
 
@@ -162,14 +158,16 @@
 
 <h3 align="left">GitHub Stats:</h3>
 
+<h2 align="center">GitHub Stats</h2>
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" alt="github stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight" alt="github streak" />
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=YOUR_GITHUB_USERNAME&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="top languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
